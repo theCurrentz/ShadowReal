@@ -1,0 +1,21 @@
+## Interface: 16001
+## Title: Shadow Real
+## IconTexture: Interface\Icons\INV_Misc_Coin_16
+## Notes: Tracks Tarnished Undermine Reals with unlooted-coin alerts, Pix Xizzix vendor catalog, and a Real-focused dungeon journal (/sreal).
+## Author: Parker Westfall
+## Version: 0.1.0
+## Category: Dungeons & Raids
+## SavedVariables: ShadowRealDB
+## SavedVariablesPerCharacter: ShadowRealCharDB
+## AddonCompartmentFunc: ShadowReal_OnCompartmentClick
+
+data\constants.lua
+data\rewards.lua
+data\dungeons.lua
+core\logic.lua
+core\tracker.lua
+ui\chrome.lua
+ui\alert.lua
+ui\window.lua
+ui\minimap.lua
+core\init.lua
